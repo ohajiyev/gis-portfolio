@@ -1,0 +1,2 @@
+# Geospatial portfolio
+Static site with two independent interactive studies. Open index.html in a browser or host these files at a GitHub Pages project root. No backend or account secrets. The Caspian page has a static overlay for previews that do not run JavaScript; open in a browser for live controls. The embedded data is public Earth Search/Copernicus and USGS/Natural Earth; source and methods are listed on each page.
